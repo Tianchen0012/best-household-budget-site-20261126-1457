@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5c46">
+<title>Hearth Budget — Dashboard</title>
+<meta name="description" content="Hearth Budget is the Alder family's household budget: monthly overview, transactions, category budgets, savings goals and a year of history.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">⌂</span> Hearth Budget</a>
+    <nav aria-label="Main">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/history">History</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<noscript><p class="wrap">Hearth Budget needs JavaScript to show your budget — please turn it on and reload.</p></noscript>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Hearth Budget</strong> — the Alder family's household ledger. Figures are the family's own for November 2026; changes you make are saved on this device only.</p>
+    <p class="fine">A household budget site: see where the money goes, keep each category inside its limit, and watch the savings goals grow.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
